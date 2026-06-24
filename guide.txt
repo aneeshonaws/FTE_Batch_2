@@ -1,0 +1,18 @@
+VENV-Setup in window:
+----------------------
+Create virtual-env: py -m venv [venv-name] (create venv name as 'venv')
+Activating virtual-env: [venv-name]/Scripts/activate
+
+
+
+Troubleshooting PowerShell Errors:
+-------------------------------------
+If you use PowerShell and get a red error stating "Script execution is disabled on this system", Windows is blocking the script for security:
+---------------------------------------------------------------------------------------------------------------------------------------------------
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+
+
+Run command:
+----------------
+yolo predict model=best.pt source=0 show=True
